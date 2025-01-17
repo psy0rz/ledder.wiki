@@ -15,12 +15,15 @@ apt install -y podman
 ```
 podman run -d --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
 ```
+
 ### Check output:
 
 ```
 podman logs -f ledder
 
 ```
+
+The first time you run the container it will compile the SMI led driver for your raspberry PI type, so this will take a couple of minutes.
 
 You can stop/restart with podman stop ledder or podman restart ledder
 
