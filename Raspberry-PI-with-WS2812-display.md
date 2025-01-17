@@ -32,7 +32,7 @@ You can stop/restart with podman stop ledder or podman restart ledder
 ```
 podman generate systemd -n ledder > /etc/systemd/system/ledder.service
 systemctl daemon-reload
-systemctl enable meowton --now
+systemctl enable ledder
 ```
 ### Upgrade
 
