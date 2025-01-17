@@ -34,7 +34,9 @@ podman generate systemd -n ledder > /etc/systemd/system/ledder.service
 systemctl daemon-reload
 systemctl enable meowton --now
 ```
-### Remove
+### Remove and upgrade
+
+To upgrade to the newest version just remove it and use the docker run command from above.
 
 ```
 podman rm ledder -f
