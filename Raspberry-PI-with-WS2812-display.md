@@ -11,13 +11,14 @@ apt install podman
 ## Install and run ledder
 
 ```
-podman run --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
+podman run -d --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
 ```
 
 ### Auto start on boot
 
 ```
 podman generate systemd -n ledder > /etc/systemd/system/ledder.service
+systemctl daemon-reload
 systemctl enable meowton --now
 ```
 ### Remove
