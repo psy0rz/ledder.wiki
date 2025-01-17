@@ -13,7 +13,7 @@ apt install -y podman
 ## Install and run ledder
 
 ```
-podman run -d --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
+podman run -d --name ledder -p 3000:3000 --privileged --stop-signal SIGKILL -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
 ```
 
 ### Check output:
