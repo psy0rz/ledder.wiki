@@ -1,3 +1,5 @@
+** **THIS PAGE IS WORK IN PROGRESS** **
+
 A raspberry PI can do up to 16 channels with up to 400 leds per channel. (recommended max 256 leds per channel)
 
 ## Install podman
