@@ -1,4 +1,7 @@
-Use
+A raspberry PI can do up to 16 channels with up to 400 leds per channel. (recommended max 256 leds per channel)
+
+## Config file
+
 
 This is even more powerfull: Run ledder on a raspberry and connect up to 16 strips to the GPIO pins. (Uses DisplayRPI)
 
