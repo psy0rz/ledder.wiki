@@ -13,6 +13,14 @@ apt install podman
 ```
 podman run -d --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
 ```
+### Check output:
+
+```
+podman logs ledder
+
+```
+
+You can stop/restart with podman stop ledder or podman restart ledder
 
 ### Auto start on boot
 
