@@ -5,7 +5,7 @@ A raspberry PI can do up to 16 channels with up to 400 leds per channel. (recomm
 To make things easier, we will install and manage ledder via podman.
 
 ```
-apt install podman
+apt install -y podman
 ```
 
 ## Install and run ledder
