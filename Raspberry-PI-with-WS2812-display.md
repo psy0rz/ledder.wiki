@@ -34,9 +34,15 @@ podman generate systemd -n ledder > /etc/systemd/system/ledder.service
 systemctl daemon-reload
 systemctl enable meowton --now
 ```
-### Remove and upgrade
+### Upgrade
 
-To upgrade to the newest version just remove it and use the docker run command from above.
+To check and download the new container image version:
+
+```
+podman pull docker.io/psy0rz/ledder
+```
+If it downloaded a newer image, you will need to remove the container like this, and use the podman run command from above again.
+
 
 ```
 podman rm ledder -f
