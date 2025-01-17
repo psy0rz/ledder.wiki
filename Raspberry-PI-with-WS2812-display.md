@@ -18,7 +18,7 @@ podman run -d --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/d
 ### Check output:
 
 ```
-podman logs ledder
+podman logs -f ledder
 
 ```
 
