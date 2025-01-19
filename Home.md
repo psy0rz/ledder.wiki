@@ -1,5 +1,25 @@
 Welcome to the ledder wiki!
 
-## Howtos
+**wiki is a work in progress**
+
+## Displays
+
+### Realtime vs streaming
+
+Realtime displays:
+ * Start sending data/displaying stuff as soon as you start ledder
+ * Server determines the timing.
+ * Meant for local displays on the same network that are listening for a connection.
+ * All displays run in sync
+
+Streaming displays:
+ * Data is sent on request
+ * Timing is done by the client
+ * Meant for online displays that connect to a central server.
+ * Can store animations and replay them in a loop.
+
+For now the only streaming type is the ledstream http display. 
+
+### Examples
 
  * [[Raspberry PI with WS2812 display]]
