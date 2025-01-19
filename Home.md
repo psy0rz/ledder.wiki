@@ -13,8 +13,8 @@ Realtime displays:
  * All displays run in sync
 
 Streaming displays:
- * Data is sent on request
- * Timing is done by the client
+ * Data is sent when a client requests it. 
+ * Timing is done by the client. (server renders/sends data as fast as the client reads it)
  * Meant for online displays that connect to a central server.
  * Can store animations and replay them in a loop.
 
