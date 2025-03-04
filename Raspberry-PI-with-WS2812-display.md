@@ -99,7 +99,7 @@ There are many possible arrangement of leds, here are some examples
 ![](https://github.com/psy0rz/rpi-ws281x-smi/blob/main/rpi-smi-pins.png)
 
 
-## displayconf.js: 8 strings
+## configuration: 8 led strings
 
 
 ![](https://private-user-images.githubusercontent.com/1179017/350914025-a7cd93f2-5696-4c3f-a943-3db96c7723bd.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDExMDQ5MjgsIm5iZiI6MTc0MTEwNDYyOCwicGF0aCI6Ii8xMTc5MDE3LzM1MDkxNDAyNS1hN2NkOTNmMi01Njk2LTRjM2YtYTk0My0zZGI5NmM3NzIzYmQuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MDMwNCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTAzMDRUMTYxMDI4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9NTJmZWNkYTZlNTU3OTZkZDUxNjU4YTk1OTY2YjBhMGFkZjJkY2ExMDMyYzJjZTgzMGE3NzU0OGQ5NTU1ZjljMCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.PPT-iMvqqgJrKbLZ5uNAea1thc0gdF2X-yjv0Y9eoO4)
@@ -122,4 +122,25 @@ export let brightness = 255
 export let gamma = 2.8
 ```
 
+## Configuration: circle marquee
+
+<img width="947" alt="image" src="https://github.com/user-attachments/assets/35b26ad9-1d93-46cf-ab46-c9dffce8106a" />
+
+Raspberry PI with 5 displays next to eachother in a loop, the displays are zigzag displays of 8x32 pixels (standard ali express ws2812 matrix stuff)
+
+```
+import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
+
+export let displayList = []
+
+let mapper = new OffsetMapper(32*5, 8, false)
+mapper.zigZagY()
+mapper.flipY()
+displayList.push(new DisplayRPI(mapper, 32*8))
+
+export let animation = "Tests/TestMatrix/default"
+export let brightness = 255
+export let gamma = 2.8
+
+```
 
