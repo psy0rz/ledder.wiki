@@ -144,3 +144,39 @@ export let gamma = 2.8
 
 ```
 
+## Configuration: 10 stacked 8*32 displays
+
+<img width="745" alt="image" src="https://github.com/user-attachments/assets/26f0e116-590c-4e43-bc70-fcb4ff08fcb8" />
+
+Raspberry PI with 10 portrait 8x32 displays next to eachother. Each channel has one display. To figure our the displayNr order, use Tests/TestGrid/alu10x
+
+
+```
+import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
+
+
+export let displayList = []
+
+let matrixZigZag = new OffsetMapper(8, 32, true)
+matrixZigZag.zigZagX()
+matrixZigZag.flipX()
+matrixZigZag.flipY()
+
+let stackedMatrix = new OffsetMapper(8*10, 32, true)
+stackedMatrix.addGrid(matrixZigZag, 0,0, 6)
+stackedMatrix.addGrid(matrixZigZag, 1,0, 4)
+stackedMatrix.addGrid(matrixZigZag, 2,0, 2)
+stackedMatrix.addGrid(matrixZigZag, 3,0, 3)
+stackedMatrix.addGrid(matrixZigZag, 4,0, 0)
+stackedMatrix.addGrid(matrixZigZag, 5,0, 8)
+stackedMatrix.addGrid(matrixZigZag, 6,0, 1)
+stackedMatrix.addGrid(matrixZigZag, 7,0, 9)
+stackedMatrix.addGrid(matrixZigZag, 8,0, 7)
+stackedMatrix.addGrid(matrixZigZag, 9,0, 5)
+displayList.push(new DisplayRPI(stackedMatrix, 8*32)) //1 display per channel (8*32)
+
+export let animation = "Tests/TestMatrix/default"
+export let brightness = 255
+export let gamma = 2.8
+
+```
