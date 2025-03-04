@@ -4,10 +4,32 @@ It will run ledder locally.
 
 Recommended is a Raspberry PI 3 or higher, or a Pi Zero W 2.
 
-# Pinout
+# Configuration
 
+## Pinout
 
 ![](https://github.com/psy0rz/rpi-ws281x-smi/blob/main/rpi-smi-pins.png)
+
+
+## displayconf.js: 8 strings
+
+8 ledstrings with 66 leds on volleyball net.
+
+The last parameter of the offsetmapper is the channel order. (normally row 1 should be at SD1 , etc)
+
+```
+import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
+
+export let displayList = []
+
+let mapper = new OffsetMapper(66, 8, true, [1,2,3,6,5,7,4,0])
+mapper.flipY()
+displayList.push(new DisplayRPI(mapper,66,1))
+
+export let animation = "Tests/TestMatrix/default"
+export let brightness = 255
+export let gamma = 2.8
+```
 
 
 ## 1. Flash Rapsberry PI OS Lite 32-bit. (Debian bookworm/12) on your SDcard.
