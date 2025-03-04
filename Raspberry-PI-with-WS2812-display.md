@@ -46,6 +46,8 @@ apt install -y podman
 
 ## 4. Install and run ledder
 
+NOTE: first create a displayconf.js, from the examples later on this page.
+
 ```
 podman run -d --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
 ```
