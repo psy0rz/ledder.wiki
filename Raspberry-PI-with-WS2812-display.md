@@ -1,8 +1,14 @@
-** **THIS PAGE IS WORK IN PROGRESS** **
-
 A raspberry PI can do up to 16 channels with up to 400 leds per channel. (recommended max 256 leds per channel)
 
+It will run ledder locally.
+
 Recommended is a Raspberry PI 3 or higher, or a Pi Zero W 2.
+
+# Pinout
+
+
+![](https://github.com/psy0rz/rpi-ws281x-smi/blob/main/rpi-smi-pins.png)
+
 
 ## 1. Flash Rapsberry PI OS Lite 32-bit. (Debian bookworm/12) on your SDcard.
 
