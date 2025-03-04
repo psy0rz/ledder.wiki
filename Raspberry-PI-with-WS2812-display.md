@@ -2,7 +2,39 @@
 
 A raspberry PI can do up to 16 channels with up to 400 leds per channel. (recommended max 256 leds per channel)
 
-## Install podman
+Recommended is a Raspberry PI 3 or higher, or a Pi Zero W 2.
+
+## 1. Flash Rapsberry PI OS Lite 32-bit. (Debian bookworm/12) on your SDcard.
+
+Make sure to use a **32-bit** OS.
+
+Use rpi-imager to make this easier: <https://www.raspberrypi.com/software/>
+
+## 2. Disable audio drivers
+
+Important, the audio drivers conflicts, so you will get glitches if its enabled.
+
+To disable them, create a file /etc/modprobe.d/blacklist-ws281x.conf with:
+```
+blacklist snd_bcm2835
+blacklist snd_pcm
+blacklist snd_timer
+blacklist snd_pcsp
+blacklist snd
+blacklist snd_soc_core
+blacklist snd_pcm_dmaengine
+blacklist snd_soc_hdmi_codec
+blacklist snd_compress
+blacklist vc4
+```
+
+And run:
+```
+update-initramfs -u
+reboot
+```
+
+## 3. Install podman
 
 To make things easier, we will install and manage ledder via podman.
 
@@ -10,7 +42,7 @@ To make things easier, we will install and manage ledder via podman.
 apt install -y podman
 ```
 
-## Install and run ledder
+## 4. Install and run ledder
 
 ```
 podman run -d --name ledder -p 3000:3000 --privileged -v ./displayconf.js:/app/displayconf.js docker.io/psy0rz/ledder
@@ -27,14 +59,15 @@ The first time you run the container it will compile the SMI led driver for your
 
 You can stop/restart with podman stop ledder or podman restart ledder
 
-### Auto start on boot
+## 5. Auto start on boot
 
 ```
 podman generate systemd -n ledder > /etc/systemd/system/ledder.service
 systemctl daemon-reload
 systemctl enable ledder
 ```
-### Upgrade
+
+## 6. Upgrade
 
 To check and download the new container image version:
 
@@ -48,24 +81,9 @@ If it downloaded a newer image, you will need to remove the container like this,
 podman rm ledder -f
 ```
 
-## Config file
+## More info:
+
+It uses this module for actual led control: [RPI-ws281x-smi](https://github.com/psy0rz/rpi-ws281x-smi)
 
 
-This is even more powerfull: Run ledder on a raspberry and connect up to 16 strips to the GPIO pins. (Uses DisplayRPI)
-
-It depends on this module, install and test it first: [RPI-ws281x-smi](https://github.com/psy0rz/rpi-ws281x-smi)
-
-NOTE: That module only works with a 32-bit OS! I'm using Rapsberry PI OS Lite 32-bit. (Debian bookworm/12)
-
-Then, from the ledder directory run:
-```console
-npm i cmake-js
-npm i ../rpi-ws281x-smi/
-```
-
-Use an example from displayconf-example.js to configure the DisplayRPI driver.
-
-NOTE2: Since the pi probably doesnt have enough memory to build the vite-stuff, i usally run npm buildweb somewhere else and upload the result.
-
-We really need a prebuilt docker image for this :)
 
