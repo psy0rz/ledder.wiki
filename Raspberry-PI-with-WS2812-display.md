@@ -98,6 +98,7 @@ There are many possible arrangement of leds, here are some examples
 
 ![](https://github.com/psy0rz/rpi-ws281x-smi/blob/main/rpi-smi-pins.png)
 
+Usually it's easiest to have row 1 or display 1 on output SD0 etc. But it's possible to adjust the order in software. (the examples do this since I copied them from real projects)
 
 ## configuration: 8 led strings
 
@@ -106,7 +107,7 @@ There are many possible arrangement of leds, here are some examples
 
 8 ledstrings with 66 leds on volleyball net.
 
-The last parameter of the offsetmapper is the channel order. (normally row 1 should be at SD1 , etc)
+The last parameter of the offsetmapper is the channel order. (normally row 1 should be at SD0 , etc)
 
 ```
 import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
