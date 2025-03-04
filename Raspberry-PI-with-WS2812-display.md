@@ -31,6 +31,7 @@ export let brightness = 255
 export let gamma = 2.8
 ```
 
+# Installation
 
 ## 1. Flash Rapsberry PI OS Lite 32-bit. (Debian bookworm/12) on your SDcard.
 
