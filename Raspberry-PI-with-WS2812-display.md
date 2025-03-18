@@ -109,12 +109,13 @@ Usually it's easiest to have row 1 or display 1 on output SD0 etc. But it's poss
 
 The last parameter of the offsetmapper is the channel order. (normally row 1 should be at SD0 , etc)
 
+The last parameter of DisplayRPI is the RGB order (change it to 0 if the colors are wrong)
 ```
 import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
 
 export let displayList = []
 
-let mapper = new OffsetMapper(66, 8, true, [1,2,3,6,5,7,4,0])
+let mapper = new OffsetMapper(66, 8, true, [0,1,2,3,4,5,6,7])
 mapper.flipY()
 displayList.push(new DisplayRPI(mapper,66,1))
 
