@@ -112,6 +112,7 @@ The last parameter of the offsetmapper is the channel order. (normally row 1 sho
 The last parameter of DisplayRPI is the RGB order (change it to 0 if the colors are wrong)
 ```
 import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
+import OffsetMapper from "./ledder/server/drivers/OffsetMapper.js"
 
 export let displayList = []
 
@@ -132,6 +133,7 @@ Raspberry PI with 5 displays next to eachother in a loop, the displays are zigza
 
 ```
 import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
+import OffsetMapper from "./ledder/server/drivers/OffsetMapper.js"
 
 export let displayList = []
 
@@ -155,6 +157,7 @@ Raspberry PI with 10 portrait 8x32 displays next to eachother. Each channel has 
 
 ```
 import {DisplayRPI} from "./ledder/server/drivers/DisplayRPI.js"
+import OffsetMapper from "./ledder/server/drivers/OffsetMapper.js"
 
 
 export let displayList = []
