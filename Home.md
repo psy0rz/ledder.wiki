@@ -20,6 +20,6 @@ Streaming displays:
 
 For now the only streaming type is the ledstream http display. 
 
-### Examples
+### Tutorials
 
  * [[Raspberry PI with WS2812 display]]
