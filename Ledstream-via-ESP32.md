@@ -8,7 +8,18 @@ Then come back for the configuration.
 
 ## ledder configuration
 
+Create a displayconf.js like this:
+```
+import OffsetMapper from "./ledder/server/drivers/OffsetMapper.js"
+import {DisplayQOIShttp} from "./ledder/server/drivers/DisplayQOIShttp.js";
+export let displayList = []
+
+let mapper = new OffsetMapper(64, 32, true)
+displayList.push(new DisplayQOIShttp(mapper, "983DAEEDA39C" ))
 ```
 
-```
+Make sure the width and height correspond with how you configured ledstream.
+
+The ID should be the mac adress of your esp32. You can find it in the log output of ledder when it tries to connect.
+
 
