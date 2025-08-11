@@ -12,6 +12,8 @@ Make the gridSize bigger than the pixelSize to get some nice led-like rendering.
 ```
 import DisplayPixelflut from "./ledder/server/drivers/DisplayPixelflut.js";
 let display=new DisplayPixelflut(128,32,'tickerpi.lan.nurd.space', 5004, 12,10)
+display.offsetX=100
+display.offsetY=100
 displayList.push(display)
 ```
 ## binary mode flut protocol
