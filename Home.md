@@ -11,8 +11,6 @@
  * Advanced: [[Raspberry PI with WS2812 display]] (standalone, no bandwidth usage, up to 16channels x 256leds = 4096)
  * [[Pixelflut]] Usually used at hacker events and LAN parties.
 
-Ledder can control leds in multiple ways:
-
 <img width="974" alt="image" src="https://github.com/user-attachments/assets/9ee2360f-804b-4347-aad5-07fc43c55c9b" />
 
 
