@@ -25,6 +25,8 @@ Go to http://localhost:3000
 
 # Running via docker 
 
+## From a cloned repository
+
 If you cloned the repository you can just do:
 ```
 docker-compose up
@@ -32,3 +34,9 @@ docker-compose up
 Takes a while, since it has to render the previews the first time.
 
 Go to <http://localhost:3000> when its done.
+
+## Direct docker image
+
+We also have official docker images. (we also use them on the Raspberry Pi)
+
+
