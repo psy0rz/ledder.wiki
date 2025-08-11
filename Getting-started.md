@@ -18,6 +18,8 @@ Installing/building takes long, but after that starting will be fast:
 npm start
 ```
 
+It will automatically create a new displayconf.js
+
 Go to http://localhost:3000
 
 ![](https://github.com/psy0rz/ledder/blob/main/doc/2022-12-30_23-25_1.png)
