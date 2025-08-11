@@ -3,7 +3,7 @@
 
 LIVE DEMO: https://ledder.datux.nl/
 
- * [Getting started] Download and run ledder server.
+ * [[Getting started]] Download and run ledder server.
 
 ## Examples and tutorials
 
