@@ -1,4 +1,4 @@
-== Using WLED ==
+# Using WLED 
 
 You can just use the [WLED](https://kno.wled.ge/) project. (Ledder uses [DRGB mode](https://github.com/Aircoookie/WLED/wiki/UDP-Realtime-Control) )
 
