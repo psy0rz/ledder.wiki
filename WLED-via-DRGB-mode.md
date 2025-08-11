@@ -19,4 +19,7 @@ export let displayList = []
 displayList.push(new DisplayWLED(37,8, false, false, '10.0.0.209'))
 ```
 
+The two numbers are the width and height. The other parameters are for flipping, and the ip.
+
 In WLED you can configure the 2D matrix config to configure the display layout.
+
