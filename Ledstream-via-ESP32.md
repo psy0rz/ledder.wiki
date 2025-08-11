@@ -6,6 +6,8 @@ Follow this to get ledstream installed: https://github.com/psy0rz/ledstream/blob
 
 Then come back for the configuration.
 
+Also ledstream can store an animation to flash and play it in a loop.
+
 ## ledder configuration
 
 Create a displayconf.js like this:
