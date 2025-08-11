@@ -3,6 +3,8 @@
 
 LIVE DEMO: https://ledder.datux.nl/
 
+ * [Getting started] Download and run ledder server.
+
 ## Examples and tutorials
 
  * Easy: [[WLED via DRGB mode]] (up to 400 leds, uses more bandwidth)
