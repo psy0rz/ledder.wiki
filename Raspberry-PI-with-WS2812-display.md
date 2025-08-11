@@ -102,7 +102,16 @@ Usually it's easiest to have row 1 or display 1 on output SD0 etc. But it's poss
 
 ## configuration: Volleybal net
 
-8 ledstrings with 90 leds on volleyball net:
+8 ledstrings with 90 leds on volleyball net. It can be easily rolled up to take to hacker camps.
+
+Ingredients:
+ * Raspberry Pi Zero 2
+ * Official volleybal net ( 10cm x 10cm grid size): https://sportnettenshop.nl/collections/online-volleybalnetten-bestellen-doe-je-hier-zeer-snelle-levering/products/volleybalnet-meest-eenvoudige-uitvoering
+ * Led strings: https://nl.aliexpress.com/item/1005005551648167.html  (Choose transparent Big Led)
+ * lots tierips :)
+ * Power supply. (It draws 32 A at max current)
+
+![image](https://github.com/user-attachments/assets/5ab1ba8e-be0b-4d0d-af6c-b982f8a94093)
 
 ![photo_6015022336098550508_y](https://github.com/user-attachments/assets/cf4434a4-1626-4e7f-85ec-732aaad85866)
 
