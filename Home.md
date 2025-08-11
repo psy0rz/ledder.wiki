@@ -1,11 +1,13 @@
-
+# Ledder
 ![](https://github.com/psy0rz/ledder/raw/main/doc/2022-12-30_23-25.png)
 
 LIVE DEMO: https://ledder.datux.nl/
 
+# Examples and tutorials
+
  * [[Getting started]] Download and run ledder server.
 
-## Examples and tutorials
+## Displays and drivers
 
  * Easy: [[WLED via DRGB mode]] (up to 400 leds, uses more bandwidth)
  * Advanced: [[Ledstream via ESP32]] (up to 8channels x 256leds = 2048)
