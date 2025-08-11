@@ -29,13 +29,13 @@ Go to http://localhost:3000
 
 If you cloned the repository you can just do, create a `displayconf.js` file and do:
 ```
-docker-compose up
+docker-compose up --build
 ```
 Takes a while, since it has to render the previews the first time.
 
 It will enter the presets directory from the repository, so presets you safe will be permanent.
 
-Go to <http://localhost:3000> when its done.
+Go to <http://localhost:3000> 
 
 ## Direct docker image
 
