@@ -1,6 +1,11 @@
-A raspberry PI can do up to 16 channels with up to 400 leds per channel. (recommended max 256 leds per channel)
 
-It will run ledder locally.
+# Advanced via raspberry
+
+This is even more powerful: Run ledder on a raspberry and connect up to 16 strips to the GPIO pins. (Uses DisplayRPI)
+
+It depends on this module, install and test it first: [RPI-ws281x-smi](https://github.com/psy0rz/rpi-ws281x-smi)
+
+NOTE: That module only works with a 32-bit OS! I'm using Raspberry PI OS Lite 32-bit. (Debian bookworm/12)
 
 Recommended is a Raspberry PI 3 or higher, or a Pi Zero W 2.
 
