@@ -1,0 +1,33 @@
+# Getting started 
+
+You can run ledder with docker or directly with NodeJS. 
+
+## Running via NodeJS directly
+
+Go the the cloned reposity.
+
+If you run it the first time, or did an update:
+```
+npm install
+npm run build
+```
+
+Installing/building takes long, but after that starting will be fast:
+
+```
+npm start
+```
+
+Go to http://localhost:3000
+
+![ledder](./doc/2022-12-30_23-25_1.png)
+
+# Running via docker 
+
+If you cloned the repository you can just do:
+```
+docker-compose up
+```
+Takes a while, since it has to render the previews the first time.
+
+Go to <http://localhost:3000> when its done.
