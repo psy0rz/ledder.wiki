@@ -35,12 +35,19 @@ docker-compose up --build
 ```
 Takes a while, since it has to render the previews the first time.
 
-It will enter the presets directory from the repository, so presets you safe will be permanent.
+It will use the presets directory from the repository, so presets you safe will be permanent.
 
 Go to <http://localhost:3000> 
 
 ## Direct docker image
 
 We also have official docker images. (we also use them on the Raspberry Pi)
+
+Create a displayconf.js and run:
+```
+docker run --name ledder -p 3000:3000 -v ./displayconf.js:/app/displayconf.js psy0rz/ledder
+```
+
+To update etc just do the regular docker things or create a docker-compose.js to make life easier :)
 
 
