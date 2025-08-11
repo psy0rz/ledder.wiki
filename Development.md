@@ -1,4 +1,4 @@
-# Creating animations
+# Development
 
 * Cool ledder stuff is under ledder/
 
