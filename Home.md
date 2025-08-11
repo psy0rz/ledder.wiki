@@ -2,6 +2,7 @@ Welcome to the ledder wiki!
 
 **wiki is a work in progress**
 
-### Tutorials
+### Using hardware
 
- * [[Raspberry PI with WS2812 display]]
+ * Easy: [[WLED via DRGB mode]]
+ * Advanced: [[Raspberry PI with WS2812 display]]
