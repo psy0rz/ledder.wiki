@@ -1,11 +1,7 @@
 
-**wiki is a work in progress**
+![](https://github.com/psy0rz/ledder/raw/main/doc/2022-12-30_23-25.png)
 
-# Overview picture
 
-Ledder can control leds in multiple ways:
-
-<img width="974" alt="image" src="https://github.com/user-attachments/assets/9ee2360f-804b-4347-aad5-07fc43c55c9b" />
 
 
 ## Examples and tutorials
@@ -15,7 +11,10 @@ Ledder can control leds in multiple ways:
  * Advanced: [[Raspberry PI with WS2812 display]] (standalone, no bandwidth usage, up to 16channels x 256leds = 4096)
  * [[Pixelflut]] Usually used at hacker events and LAN parties.
 
-You can also use the pixelflut modules to send the data to existing displays.
+Ledder can control leds in multiple ways:
+
+<img width="974" alt="image" src="https://github.com/user-attachments/assets/9ee2360f-804b-4347-aad5-07fc43c55c9b" />
+
 
 ## Other stuff
 
