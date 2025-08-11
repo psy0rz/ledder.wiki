@@ -55,7 +55,7 @@ Its setup this way so that we can add/remove sets of huge pixelLists and still h
 
 Its important to remember that variables in javascript are actually references to objects.
 
-![](doc/referencememe.png)
+![](https://github.com/psy0rz/ledder/blob/main/doc/referencememe.png)
 
 For example:
 ```typescript
