@@ -29,7 +29,7 @@ Go to http://localhost:3000
 
 ## From a cloned repository
 
-If you cloned the repository you can just do, create a `displayconf.js` file and do:
+If you cloned the repository, create a `displayconf.js` file and do:
 ```
 docker-compose up --build
 ```
