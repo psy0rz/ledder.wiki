@@ -20,7 +20,8 @@ npm start
 
 Go to http://localhost:3000
 
-![ledder](./doc/2022-12-30_23-25_1.png)
+![](https://github.com/psy0rz/ledder/blob/main/doc/2022-12-30_23-25_1.png)
+
 
 # Running via docker 
 
