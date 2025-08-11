@@ -100,12 +100,12 @@ There are many possible arrangement of leds, here are some examples
 
 Usually it's easiest to have row 1 or display 1 on output SD0 etc. But it's possible to adjust the order in software. (the examples do this since I copied them from real projects)
 
-## configuration: 8 led strings
+## configuration: Volleybal net
 
+8 ledstrings with 90 leds on volleyball net:
 
 ![photo_6015022336098550508_y](https://github.com/user-attachments/assets/cf4434a4-1626-4e7f-85ec-732aaad85866)
 
-8 ledstrings with 66 leds on volleyball net.
 
 The last parameter of the offsetmapper is the channel order. (normally row 1 should be at SD0 , etc)
 
@@ -116,13 +116,10 @@ import OffsetMapper from "./ledder/server/drivers/OffsetMapper.js"
 
 export let displayList = []
 
-let mapper = new OffsetMapper(66, 8, true, [0,1,2,3,4,5,6,7])
+let mapper = new OffsetMapper(90, 8, true, [0,1,2,3,4,5,6,7])
 mapper.flipY()
-displayList.push(new DisplayRPI(mapper,66,1))
+displayList.push(new DisplayRPI(mapper,90,1))
 
-export let animation = "Tests/TestMatrix/default"
-export let brightness = 255
-export let gamma = 2.8
 ```
 
 ## Configuration: circle marquee
@@ -142,9 +139,6 @@ mapper.zigZagY()
 mapper.flipY()
 displayList.push(new DisplayRPI(mapper, 32*8))
 
-export let animation = "Tests/TestMatrix/default"
-export let brightness = 255
-export let gamma = 2.8
 
 ```
 
@@ -180,8 +174,5 @@ stackedMatrix.addGrid(matrixZigZag, 8,0, 7)
 stackedMatrix.addGrid(matrixZigZag, 9,0, 5)
 displayList.push(new DisplayRPI(stackedMatrix, 8*32)) //1 display per channel (8*32)
 
-export let animation = "Tests/TestMatrix/default"
-export let brightness = 255
-export let gamma = 2.8
 
 ```
