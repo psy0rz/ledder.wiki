@@ -17,8 +17,9 @@ Ledder can control leds in multiple ways:
 
 You can also use the pixelflut modules to send the data to existing displays.
 
-## Creating your own animations
+## Other stuff
 
-[[Development]]
+* [[Development]] Create your own animations in nodejs.
+* [[MQTT]] Control animations via mqtt
 
 
