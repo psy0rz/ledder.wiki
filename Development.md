@@ -8,7 +8,9 @@ Its much easier if you have a good editor that does good autocompletion. (Its th
 
 # Starting ledder for development mode
 
-Just start ledder normally (npm run start). (**DONT** use npm run dev! This is actually for web development of the userinterface!) 
+Just start ledder normally: `npm run start`. 
+
+(**DONT** use npm run dev! This is actually for web development of the userinterface!) 
 
 Ledder will automaticly reload and restart and animation when it detects you've changed the animation-file on disk.
 
