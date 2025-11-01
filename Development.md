@@ -6,6 +6,14 @@
 
 Its much easier if you have a good editor that does good autocompletion. (Its the main reason i'm using Webstorm)
 
+# Starting ledder for development mode
+
+Just start ledder normally (npm run start). (**DONT** use npm run dev! This is actually for web development of the userinterface!) 
+
+Ledder will automaticly reload and restart and animation when it detects you've changed the animation-file on disk.
+
+For changes in other files you will have to restart ledder. (Webinterface will automatically reconnect and stay on the same page)
+
 # Using ledder to create animations
 
 ## Pixels and colors
