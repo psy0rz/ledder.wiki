@@ -4,7 +4,7 @@ This is a display driver for the **IDM 64x64 LED Matrix Display** that integrate
 
 ## Hardware
 
-- IDM 64x64 pixel LED matrix display ([Aliexpress link](https://de.aliexpress.com/item/1005006105517779.html))
+- IDM 64x64 pixel LED matrix display ([Aliexpress link](https://nl.aliexpress.com/item/1005007669717943.html))
 - Bluetooth connectivity
 
 ## Requirements
