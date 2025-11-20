@@ -45,7 +45,7 @@ cd HUB75_5A75B/scripts
 ```
 
 ### 3. Flash Firmware (If Required)
-Most cards need compatible firmware. See [`docs/FIRMWARE-GUIDE.md`](docs/FIRMWARE-GUIDE.md)
+Most cards need compatible firmware. See [`https://github.com/psy0rz/ledder/tree/main/docs/FIRMWARE-GUIDE.md`](docs/FIRMWARE-GUIDE.md)
 
 **Quick summary:**
 - Get FT2232H programmer (~$20)
