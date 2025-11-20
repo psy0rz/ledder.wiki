@@ -15,7 +15,7 @@ LIVE DEMO: https://ledder.datux.nl/
  * [[Pixelflut]] Usually used at hacker events and LAN parties.
  * [[IDM64x64 bluetooth display]] being sold at AliExpress.
  * [[Chromecast]] to stream the animations to your TV
- * [[Colorlight 5a-75b HUB75 board]] very experimental FPGA firmware (work in progress)
+ * [[Hub75 Colorlight 5a-75b]] very experimental FPGA firmware (work in progress)
  * Other examples are in the [Default config](https://github.com/psy0rz/ledder/blob/main/displayconf-example.js). It has many complex led-layout examples.
 
 <img width="974" alt="image" src="https://github.com/user-attachments/assets/9ee2360f-804b-4347-aad5-07fc43c55c9b" />
