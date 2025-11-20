@@ -75,10 +75,10 @@ export let displayList = [
 
 | Document | Description |
 |----------|-------------|
-| **[HARDWARE-GUIDE.md](docs/HARDWARE-GUIDE.md)** | Card specs, pinouts, power requirements |
-| **[FIRMWARE-GUIDE.md](docs/FIRMWARE-GUIDE.md)** | Complete firmware flashing instructions |
-| **[TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)** | Common problems and solutions |
-| **[PROTOCOL-REFERENCE.md](docs/PROTOCOL-REFERENCE.md)** | Technical protocol implementation |
+| **[HARDWARE-GUIDE.md](https://github.com/psy0rz/ledder/tree/main/docs/HARDWARE-GUIDE.md)** | Card specs, pinouts, power requirements |
+| **[FIRMWARE-GUIDE.md](https://github.com/psy0rz/ledder/tree/main/docs/FIRMWARE-GUIDE.md)** | Complete firmware flashing instructions |
+| **[TROUBLESHOOTING.md](https://github.com/psy0rz/ledder/tree/main/docs/TROUBLESHOOTING.md)** | Common problems and solutions |
+| **[PROTOCOL-REFERENCE.md](https://github.com/psy0rz/ledder/tree/main/docs/PROTOCOL-REFERENCE.md)** | Technical protocol implementation |
 
 ## 🛠️ Scripts & Tools
 
@@ -179,7 +179,7 @@ const customLayout = new OffsetMapper(256, 128, false)
 | Wrong colors | Verify panel wiring |
 | No display | Check HUB75 connections |
 
-See [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md) for detailed solutions.
+See [`docs/TROUBLESHOOTING.md`](https://github.com/psy0rz/ledder/tree/main/docs/TROUBLESHOOTING.md) for detailed solutions.
 
 ## 🌐 Resources
 
