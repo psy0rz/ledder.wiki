@@ -14,7 +14,7 @@ LIVE DEMO: https://ledder.datux.nl/
  * Advanced: [[Raspberry PI with WS2812 display]] (standalone, no bandwidth usage, up to 16channels x 256leds = 4096)
  * [[Pixelflut]] Usually used at hacker events and LAN parties.
  * [[IDM64x64 bluetooth display]] being sold at AliExpress.
- * [[Chromecast]] to stream the animations to your TV
+ * [[Google Chromecast]] to stream the big-pixel animations to your TV
  * [[Hub75 Colorlight 5a-75b]] very experimental FPGA firmware (work in progress)
  * Other examples are in the [Default config](https://github.com/psy0rz/ledder/blob/main/displayconf-example.js). It has many complex led-layout examples.
 
