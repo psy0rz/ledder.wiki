@@ -23,3 +23,8 @@ The two numbers are the width and height. The other parameters are for flipping,
 
 In WLED you can configure the 2D matrix config to configure the display layout.
 
+
+## More performance?
+
+If you want more leds, less bandwidth and less network jitter, use ledstream instead: https://github.com/psy0rz/ledder/wiki/Ledstream-via-ESP32
+
