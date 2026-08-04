@@ -1,8 +1,10 @@
 ### Advanced via Ledstream
 
-If you want to control many ws2812 leds in realtime, the DRGB protocol isnt powerful enough. Also WLED doesnt support updating multiple WS2812 ledstrips in parallel, and its sentitive to network jittering.
+If you want to control many ws2812 leds in realtime, the WLED DRGB protocol isnt powerful enough. Also WLED doesnt support updating multiple WS2812 ledstrips in parallel, and its sentitive to network jittering.
 
-Follow this to get ledstream installed: https://github.com/psy0rz/ledstream/blob/main/README.md
+Ledstream is specially made to connect to ledder and stream via http. It cant do any of the things WLED can, and its more complicated to get running, but its highly recommended for many leds or HUB75 support:
+
+Read this: https://github.com/psy0rz/ledstream/blob/main/README.md
 
 Then come back for the configuration.
 
