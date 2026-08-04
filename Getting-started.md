@@ -48,6 +48,6 @@ Create a displayconf.js and run:
 docker run --name ledder -p 3000:3000 -v ./displayconf.js:/app/displayconf.js psy0rz/ledder
 ```
 
-To update etc just do the regular docker things or create a docker-compose.js to make life easier :)
+To update etc just do the regular docker things or create a docker-compose.yml to make life easier :)
 
 
