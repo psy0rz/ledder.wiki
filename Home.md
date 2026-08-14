@@ -22,6 +22,9 @@ Currently recommended methods: Either use WLED or ledstream.
 
 <img width="974" alt="image" src="https://github.com/user-attachments/assets/9ee2360f-804b-4347-aad5-07fc43c55c9b" />
 
+## Performance?
+
+You would like that nodejs is too slow for this kind of thing, but it isn't: I'm running 12 ledstream displays of 64x32 pixels @60fps, and the node server process still uses only 10% CPU.
 
 ## Other stuff
 
