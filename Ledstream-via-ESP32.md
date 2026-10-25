@@ -1,6 +1,6 @@
 ### Advanced via Ledstream
 
-Ledstream is specially made to connect to ledder and stream via http. It cant do any of the things WLED can, and its more complicated to get running, but its highly recommended for many leds or HUB75 support.
+Ledstream is specially made to connect to ledder:
 
 * Connects via http to ledder and uses compression.
 * Low latency and no jitter.
