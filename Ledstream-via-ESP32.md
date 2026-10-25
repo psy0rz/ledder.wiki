@@ -1,14 +1,16 @@
 ### Advanced via Ledstream
 
-If you want to control many ws2812 leds in realtime, the WLED DRGB protocol isnt powerful enough. Also WLED doesnt support updating multiple WS2812 ledstrips in parallel, and its sentitive to network jittering.
+Ledstream is specially made to connect to ledder and stream via http. It cant do any of the things WLED can, and its more complicated to get running, but its highly recommended for many leds or HUB75 support.
 
-Ledstream is specially made to connect to ledder and stream via http. It cant do any of the things WLED can, and its more complicated to get running, but its highly recommended for many leds or HUB75 support:
+* Connects via http to ledder and uses compression.
+* Low latency and no jitter.
+* Supports ws2812 leds, up to 8channels x 256leds = 2048
+* Supports HUB75 displays up to 64 x 64 pixels.
+* Supports cheap Huidu WD-WF1 and Huidu WD-WF2 boards out of the box. (For HUB75 displays)
+* Can store animations to flash and loop them when offline.
 
-Read this: https://github.com/psy0rz/ledstream/blob/main/README.md
+Go here and then come back: https://github.com/psy0rz/ledstream/blob/main/README.md
 
-Then come back for the configuration.
-
-Also ledstream can store an animation to flash and play it in a loop.
 
 ## ledder configuration
 
