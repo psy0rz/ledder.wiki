@@ -13,9 +13,9 @@ Currently recommended methods: Either use WLED or ledstream.
 
  * Easy: [[WLED via DRGB mode]] (up to 400 leds, uses more bandwidth)
  * Advanced: [[Ledstream via ESP32]]
-  * Supports ws2812 leds, up to 8channels x 256leds = 2048
-  * Supports HUB75 displays up to 64 x 64 pixels.
-  * Supports cheap Huidu WD-WF1 and Huidu WD-WF2 boards out of the box. (For HUB75 displays)
+   * Supports ws2812 leds, up to 8channels x 256leds = 2048
+   * Supports HUB75 displays up to 64 x 64 pixels.
+   * Supports cheap Huidu WD-WF1 and Huidu WD-WF2 boards out of the box. (For HUB75 displays)
  * Advanced: [[Raspberry PI with WS2812 display]] (standalone, no bandwidth usage, up to 16channels x 256leds = 4096)
  * [[Pixelflut]] Usually used at hacker events and LAN parties.
  * Other examples are in the [Default config](https://github.com/psy0rz/ledder/blob/main/displayconf-example.js). It has many complex led-layout examples.
