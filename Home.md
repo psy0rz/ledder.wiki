@@ -20,7 +20,7 @@ Currently recommended methods: Either use WLED or ledstream.
  * [[Pixelflut]] Usually used at hacker events and LAN parties.
  * Other examples are in the [Default config](https://github.com/psy0rz/ledder/blob/main/displayconf-example.js). It has many complex led-layout examples.
 
-<img width="974" alt="image" src="https://github.com/user-attachments/assets/9ee2360f-804b-4347-aad5-07fc43c55c9b" />
+![Ledder overview](https://github.com/psy0rz/ledder/raw/main/doc/ledder-overview.svg)
 
 ## Performance?
 
